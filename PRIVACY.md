@@ -1,0 +1,50 @@
+# Wardlight privacy
+
+Last updated: December 31, 2026
+
+Wardlight has no accounts, ads or tracking, and its makers don't run a server that receives your data. What it saves stays on your PC.
+
+## What Wardlight reads on your PC
+
+- From the League client: your Riot ID, rank, champions, match history, friends list, champ select and settings.
+- From a running game: the live game information League offers to apps on your PC.
+- From League's files: your minimap size and the pictures of profile borders.
+- From the game's picture on your screen: the champion names on the loading screen, and the names of offered augments in ARAM Mayhem. The picture is read on your PC, and isn't saved or sent anywhere.
+
+Wardlight doesn't ask for or store your Riot password.
+
+## What Wardlight saves on your PC
+
+- Your settings, match history, rank history and notes.
+- Players you looked up, and the names of players in your saved matches.
+- Downloaded builds and pictures, so they don't have to load again.
+
+## What leaves your PC
+
+| Goes to | What is sent | When |
+| --- | --- | --- |
+| Riot's Data Dragon | A request for champion, item and picture files | When Wardlight needs game data |
+| OP.GG | Champion, opponent champion, role, game mode and chosen rank | When Wardlight loads builds, tips or tier lists |
+| OP.GG | The Riot ID and region of a player you look up, never your own account | Only if you turn on past seasons |
+| GitHub | A request for the newest version, with Wardlight's own version number. The installer is downloaded only after you click | When the window opens, at most every six hours, unless you turn off "Look for new versions" in Settings |
+| Microsoft | A download of WebView2, a Windows part Wardlight needs | Only during installation, if your PC doesn't have it |
+| YouTube or MetaBot.GG | Opens the page in your browser | Only when you click a link |
+
+Like any website, these services can see your IP address when your PC connects. Their own privacy policies apply.
+
+Some League features, such as player search, match history and automatic chat messages, go through your League client to Riot.
+
+## Your choices
+
+- Turn off past seasons in Settings to stop sending Riot IDs to OP.GG.
+- Turn off the loading screen tags and the Mayhem augment grades on the Overlay page to stop reading the screen.
+- Turn off "Look for new versions" to stop asking GitHub.
+- Uninstall Wardlight and tick "Delete the application data" to remove what it saved. Otherwise it stays on your PC.
+
+## If you appear in someone else's Wardlight
+
+That copy is on their PC, so we can't see or delete it.
+
+## Changes and contact
+
+Changes appear on this page with a new date. For questions, open an issue at https://github.com/Fihee/wardlight-download/issues. Issues are public, so please leave out private details.
