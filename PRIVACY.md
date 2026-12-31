@@ -29,6 +29,7 @@ Wardlight doesn't ask for or store your Riot password.
 | MetaBot.GG | A request for its public ARAM Mayhem pages: the list of champions, the list of augments, and the pages of the champions dealt to you or whose build you open, with the champion's name in the address. No player or account is named | In an ARAM Mayhem game, from champion select on, and when a champion's Mayhem build is loaded, at most once every 20 hours for each page |
 | OP.GG | The Riot ID and region of a player you look up, never your own account | Only if you turn on past seasons |
 | GitHub | A request for the newest version, with Wardlight's own version number. The installer is downloaded only after you click | When the window opens, at most every six hours, unless you turn off "Look for new versions" in Settings |
+| GitHub | A request for a small list of items that can't be bought together, with Wardlight's own version number | When the list on your PC is older than the current League patch, at most every six hours until the new one is there. Not when "Look for new versions" is off |
 | Microsoft | A download of WebView2, a Windows part Wardlight needs | Only during installation, if your PC doesn't have it |
 | YouTube or MetaBot.GG | Opens the page in your browser | Only when you click a link |
 
@@ -40,7 +41,7 @@ Some League features, such as player search and match history, go through your L
 
 - Turn off past seasons in Settings to stop sending Riot IDs to OP.GG.
 - Turn off the loading screen tags and the Mayhem augment grades on the Overlay page to stop reading the screen.
-- Turn off "Look for new versions" to stop asking GitHub.
+- Turn off "Look for new versions" to stop asking GitHub, both for updates and for the item list.
 - Uninstall Wardlight and tick "Delete the application data" to remove what it saved. Otherwise it stays on your PC.
 
 ## If you appear in someone else's Wardlight
