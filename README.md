@@ -2,7 +2,9 @@
 
 A free, light companion for League of Legends on Windows. No ads, no account.
 
-**[Download the newest version](https://github.com/Fihee/wardlight-download/releases/latest)**, then open the file that ends in `setup.exe`.
+## [Download Wardlight](https://github.com/Fihee/wardlight-download/raw/files/Wardlight-setup.exe)
+
+Version 0.2.6, 3 MB. Open the file when it has downloaded.
 
 > This is an early version. It isn't registered with or approved by Riot Games yet, and only a few people have used it. If something looks wrong, please write it under [Issues](https://github.com/Fihee/wardlight-download/issues). Issues are public, so leave out anything private.
 
