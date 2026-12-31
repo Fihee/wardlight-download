@@ -30,7 +30,7 @@ Follow Riot's terms and rules, including its age rules. Don't use Wardlight to h
 
 ## Other services
 
-Wardlight uses information from Riot Games, OP.GG and MetaBot.GG. They don't run or endorse Wardlight, and they have their own terms. A feature may change or stop if they change or ask us to stop.
+Wardlight uses information from Riot Games, OP.GG, MetaBot.GG and CommunityDragon. They don't run or endorse Wardlight, and they have their own terms. A feature may change or stop if they change or ask us to stop.
 
 ## Updates
 
