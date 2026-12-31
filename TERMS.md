@@ -14,7 +14,7 @@ Riot Games decides what is allowed in its games. Using any third-party app can c
 
 ## The Auto page carries more risk
 
-It can accept matches, queue again, accept trades, pick, ban, choose spells and skins, and send chat messages for you. Riot lists "taking actions on your behalf" as a problem, and it can suspend accounts for it. These actions are off until you turn them on. If you turn them on, you accept that risk, and you're responsible for any message it sends.
+It can accept matches, queue again, accept trades, pick, ban, and choose spells and skins for you. Riot lists "taking actions on your behalf" as a problem, and it can suspend accounts for it. These actions are off until you turn them on. If you turn them on, you accept that risk.
 
 ## Changes it makes in League
 

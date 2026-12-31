@@ -6,7 +6,7 @@ Wardlight has no accounts, ads or tracking, and its makers don't run a server th
 
 ## What Wardlight reads on your PC
 
-- From the League client: your Riot ID, rank, champions, match history, friends list, champ select and settings.
+- From the League client: your Riot ID, rank, champions, match history, champ select and settings.
 - From a running game: the live game information League offers to apps on your PC.
 - From League's files: your minimap size and the pictures of profile borders.
 - From the game's picture on your screen: the champion names on the loading screen, and the names of offered augments in ARAM Mayhem. The picture is read on your PC, and isn't saved or sent anywhere.
@@ -32,7 +32,7 @@ Wardlight doesn't ask for or store your Riot password.
 
 Like any website, these services can see your IP address when your PC connects. Their own privacy policies apply.
 
-Some League features, such as player search, match history and automatic chat messages, go through your League client to Riot.
+Some League features, such as player search and match history, go through your League client to Riot.
 
 ## Your choices
 
