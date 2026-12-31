@@ -1,6 +1,6 @@
 # Wardlight privacy
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
 Wardlight has no accounts, ads or tracking, and its makers don't run a server that receives your data. What it saves stays on your PC.
 
@@ -25,6 +25,8 @@ Wardlight doesn't ask for or store your Riot password.
 | --- | --- | --- |
 | Riot's Data Dragon | A request for champion, item and picture files | When Wardlight needs game data |
 | OP.GG | Champion, opponent champion, role, game mode and chosen rank | When Wardlight loads builds, tips or tier lists |
+| OP.GG | The champions dealt to you and on the bench in ARAM | In champ select, to load their win rates. Answers are kept for 20 hours |
+| MetaBot.GG | A request for its public ARAM Mayhem pages: the list of champions, the list of augments, and the page of one champion, with that champion's name in the address. No player or account is named | In ARAM Mayhem champion select, and when a champion's Mayhem build is loaded, at most once every 20 hours for each page |
 | OP.GG | The Riot ID and region of a player you look up, never your own account | Only if you turn on past seasons |
 | GitHub | A request for the newest version, with Wardlight's own version number. The installer is downloaded only after you click | When the window opens, at most every six hours, unless you turn off "Look for new versions" in Settings |
 | Microsoft | A download of WebView2, a Windows part Wardlight needs | Only during installation, if your PC doesn't have it |

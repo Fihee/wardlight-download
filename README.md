@@ -4,7 +4,7 @@ A free, light companion for League of Legends on Windows. No ads, no account.
 
 ## [Download Wardlight](https://github.com/Fihee/wardlight-download/raw/files/Wardlight-setup.exe)
 
-Version 0.2.8, 3 MB. Open the file when it has downloaded.
+Version 0.2.11, 3 MB. Open the file when it has downloaded.
 
 > This is an early version. It isn't registered with or approved by Riot Games yet, and only a few people have used it. If something looks wrong, please write it under [Issues](https://github.com/Fihee/wardlight-download/issues). Issues are public, so leave out anything private.
 
@@ -40,6 +40,6 @@ Windows Settings, Apps, Installed apps, Wardlight, Uninstall. Tick "Delete the a
 
 ## Credits
 
-Build, champion and augment statistics come from [OP.GG](https://www.op.gg). Rank averages come from [MetaBot.GG](https://metabot.gg/en/league/guides/average-stats-by-rank-cs-vision-kda). The Auto page follows League Auto Accept, copyright 2021 Artem. Other open source software: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+Build, champion and augment statistics come from [OP.GG](https://www.op.gg). Rank averages come from [MetaBot.GG](https://metabot.gg/en/league/guides/average-stats-by-rank-cs-vision-kda). ARAM Mayhem win rates, item builds and most augment grades come from [MetaBot.GG](https://metabot.gg/en/league/aram-mayhem/tier-list). The Auto page follows League Auto Accept, copyright 2021 Artem. Other open source software: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Wardlight isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.

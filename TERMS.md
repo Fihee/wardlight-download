@@ -1,6 +1,6 @@
 # Wardlight terms of use
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
 
 Wardlight is a free Windows companion app for League of Legends. By installing or using it, you agree to these terms. If you don't agree, please don't use it.
 
