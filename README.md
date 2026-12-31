@@ -40,6 +40,6 @@ Windows Settings, Apps, Installed apps, Wardlight, Uninstall. Tick "Delete the a
 
 ## Credits
 
-Build, champion and augment statistics come from [OP.GG](https://www.op.gg). Rank averages come from [MetaBot.GG](https://metabot.gg/en/league/guides/average-stats-by-rank-cs-vision-kda). ARAM Mayhem win rates, item builds and most augment grades come from [MetaBot.GG](https://metabot.gg/en/league/aram-mayhem/tier-list). The Auto page follows League Auto Accept, copyright 2021 Artem. Other open source software: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
+Build, champion and augment statistics come from [OP.GG](https://www.op.gg). Rank averages come from [MetaBot.GG](https://metabot.gg/en/league/guides/average-stats-by-rank-cs-vision-kda). ARAM Mayhem win rates, item builds and most augment grades come from [MetaBot.GG](https://metabot.gg/en/league/aram-mayhem/tier-list). Item limits are worked out from [CommunityDragon](https://www.communitydragon.org) and Riot's [Data Dragon](https://developer.riotgames.com/docs/lol). The Auto page follows League Auto Accept, copyright 2021 Artem. Other open source software: [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt).
 
 Wardlight isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.

@@ -1,0 +1,28 @@
+# After each patch: which items a player can own only one of, for Wardlight's builds. Item numbers only.
+name: Item limits
+on:
+  schedule: [{ cron: "17 5,17 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main], paths: [limits.py, .github/workflows/limits.yml] }
+permissions: { contents: write }
+jobs:
+  limits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: files, path: files }
+      - run: |
+          set -e
+          V=$(curl -fsS https://ddragon.leagueoflegends.com/api/versions.json | jq -r '.[0]')
+          if [ "$(jq -r .patch files/limits.json 2>/dev/null)" = "$V" ]; then echo "$V is there already"; exit 0; fi
+          G=$(curl -fsS https://raw.communitydragon.org/latest/content-metadata.json | jq -r .version)
+          if [ "$(echo $V | cut -d. -f1,2)" != "$(echo $G | cut -d. -f1,2)" ]; then echo "League's files are still $G, not $V"; exit 0; fi
+          curl -fsS "https://ddragon.leagueoflegends.com/cdn/$V/data/en_US/item.json" -o item.json
+          curl -fsS https://raw.communitydragon.org/latest/game/items.cdtb.bin.json -o items.json
+          python3 limits.py items.json item.json files/limits.json
+          cd files
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add limits.json && git commit -m "Item limits for $V" && git pull --rebase && git push
