@@ -17,14 +17,14 @@ Wardlight doesn't ask for or store your Riot password.
 
 - Your settings, match history, rank history and notes.
 - Players you looked up, and the names of players in your saved matches.
-- Downloaded builds and pictures, so they don't have to load again.
+- Downloaded builds and pictures, so they don't have to load again. The large pictures take up to 60 MB.
 
 ## What leaves your PC
 
 | Goes to | What is sent | When |
 | --- | --- | --- |
-| Riot's Data Dragon | A request for champion, item and picture files | When Wardlight needs game data |
-| OP.GG | Champion, opponent champion, role, game mode and chosen rank | When Wardlight loads builds, tips or tier lists |
+| Riot's Data Dragon | A request for champion, item and picture files. The large pictures include your 12 most played champions, so the request names those champions, but not you or your account | When Wardlight needs game data, and ahead of time so pictures show at once. After a League patch it asks whether each picture changed |
+| OP.GG | Champion, opponent champion, role, game mode and chosen rank | When Wardlight loads builds, tips or tier lists, and when you open a role on the Auto page, to suggest bans |
 | OP.GG | The champions dealt to you and on the bench in ARAM | In champ select, to load their win rates and builds. Win rates are kept for 20 hours |
 | MetaBot.GG | A request for its public ARAM Mayhem pages: the list of champions, the list of augments, and the pages of the champions dealt to you or whose build you open, with the champion's name in the address. No player or account is named | In an ARAM Mayhem game, from champion select on, and when a champion's Mayhem build is loaded, at most once every 20 hours for each page |
 | OP.GG | The Riot ID and region of a player you look up, never your own account | Only if you turn on past seasons |
