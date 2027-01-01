@@ -1,0 +1,34 @@
+# One copy of MetaBot.GG's ARAM Mayhem numbers for every Wardlight, so each PC doesn't load the site itself. Data: https://metabot.gg/en/league/aram-mayhem/tier-list
+name: Mayhem numbers
+on:
+  schedule: [{ cron: "41 1,7,13,19 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main], paths: [tools/mayhem-copy/**, core/src/mayhem_pages.rs, .github/workflows/mayhem.yml] }
+permissions: { contents: write }
+concurrency: mayhem
+jobs:
+  mayhem:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo build --release --locked --manifest-path tools/mayhem-copy/Cargo.toml
+      - run: |
+          mkdir out && cd out
+          curl -fsS "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/mayhem/mayhem.json" -o mayhem.json || echo "No copy yet"
+          # A refused run still keeps what it read, and ends red so GitHub tells us.
+          ok=0; ../tools/mayhem-copy/target/release/mayhem-copy mayhem.json || ok=1
+          [ -f mayhem.json ] || exit 1
+          cat > README.md <<'T'
+          # ARAM Mayhem numbers for Wardlight
+
+          Data from [MetaBot.GG](https://metabot.gg/en/league/aram-mayhem/tier-list), unchanged. Each champion in `mayhem.json` names the exact page its numbers came from. Augment grades: [MetaBot.GG](https://metabot.gg/en/league/aram-mayhem/augments). MetaBot.GG doesn't run or endorse Wardlight.
+          T
+          # Always a single commit, so old copies don't pile up.
+          git init -q -b mayhem
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add mayhem.json README.md && git commit -qm "Mayhem numbers from MetaBot.GG"
+          git -c "http.extraheader=AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)" push -qf "https://github.com/$GITHUB_REPOSITORY" mayhem
+          exit $ok
+        env: { TOKEN: "${{ github.token }}" }
