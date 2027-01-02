@@ -1,16 +1,16 @@
 # Wardlight is now Bushlamp
 
-Same app, new name.
+Same app, new name. The new page is **[github.com/Fihee/bushlamp](https://github.com/Fihee/bushlamp)**. This page stays up, and its download is the same file.
 
 A free, light companion for League of Legends on Windows. No ads, no account.
 
 If you have Wardlight, installing Bushlamp replaces it and keeps your settings and matches.
 
-## [Download Bushlamp](https://github.com/Fihee/wardlight-download/raw/files/Bushlamp-setup.exe)
+## [Download Bushlamp](https://github.com/Fihee/bushlamp/raw/files/Bushlamp-setup.exe)
 
 Version 0.2.18, 4 MB. Open the file when it has downloaded.
 
-> This is an early version. It isn't registered with or approved by Riot Games yet, and only a few people have used it. If something looks wrong, please write it under [Issues](https://github.com/Fihee/wardlight-download/issues). Issues are public, so leave out anything private.
+> This is an early version. It isn't registered with or approved by Riot Games yet, and only a few people have used it. If something looks wrong, please write it under [Issues](https://github.com/Fihee/bushlamp/issues). Issues are public, so leave out anything private.
 
 ## What it does
 

@@ -46,7 +46,7 @@ The newest version is on this page, with its date at the top.
 
 ## Contact
 
-Open an issue at https://github.com/Fihee/wardlight-download/issues. Issues are public, so please leave out private details.
+Open an issue at https://github.com/Fihee/bushlamp/issues. Issues are public, so please leave out private details.
 
 ## Riot notice
 

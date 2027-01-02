@@ -53,4 +53,4 @@ That copy is on their PC, so we can't see or delete it.
 
 ## Changes and contact
 
-Changes appear on this page with a new date. For questions, open an issue at https://github.com/Fihee/wardlight-download/issues. Issues are public, so please leave out private details.
+Changes appear on this page with a new date. For questions, open an issue at https://github.com/Fihee/bushlamp/issues. Issues are public, so please leave out private details.
